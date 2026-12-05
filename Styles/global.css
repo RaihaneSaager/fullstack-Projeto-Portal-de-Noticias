@@ -35,6 +35,22 @@ a:hover {
   color: var(--brand-color-light);
 }
 
+.container {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 32px;
+}
+
 h1, h2, h3 {
   font: inherit;
 }
+
+/* utility-first*/
+.grid {
+  display:grid;
+}
+
+.grid-flow-col {
+  grid-auto-flow: column;
+}
+
