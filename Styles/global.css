@@ -9,7 +9,7 @@
     --brand-color-dark: #1D4ED8;
     --bg-color: #0F172A;
     --stroke-color: #1E293B;
-    --ext-color-primary: #F1F5F9;
+    --text-color-primary: #F1F5F9;
     --text-color-secondary: #CBD5E1;
 
     --font-family: 'Archivo', sans-serif;
@@ -23,7 +23,7 @@
 
 body {
   font: var(--text);
-  color: var(--ext-color-primary);
+  color: var(--text-color-primary);
   background-color: var(--bg-color);
 }
 
@@ -53,3 +53,14 @@ main {
   margin-top: 40px;
 }
 
+.content-tag {
+  display: inline-block;
+  background-color: var(--brand-color-dark);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font: 500 10px/1.2 var(--font-family);
+  text-transform: uppercase;
+  letter-spacing: 0.04rem;
+  color: var(--text-color-primary);
+  box-shadow: 0px 4px 16px rgba(2, 6, 23, 0.251);
+}
