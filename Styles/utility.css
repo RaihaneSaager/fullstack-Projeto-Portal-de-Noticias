@@ -29,6 +29,6 @@
   font: var(--h3);
 }
 
-.text.sm {
+.text-sm {
   font: var(--text-sm);
 }
